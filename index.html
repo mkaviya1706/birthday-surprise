@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Happy Birthday KK</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="ambient ambient-1"></div>
+    <div class="ambient ambient-2"></div>
+    <div class="ambient ambient-3"></div>
+
+    <div class="floating-hearts" id="heart-layer"></div>
+    <div class="sparkle-layer" id="sparkle-layer"></div>
+    <div class="confetti-layer" id="confetti-layer"></div>
+
+    <main class="site-shell">
+      <section class="page active" id="page-1">
+        <div class="hero-card glass-card">
+          <p class="eyebrow">💜 A cinematic surprise for you</p>
+          <h1>💜 Happy Birthday 💜</h1>
+          <h2>Dear KK (Lithika)</h2>
+          <p class="lead">
+            Today isn't just another day...<br />
+            It's all about celebrating someone who makes the world a little brighter.
+          </p>
+          <button class="primary-btn" data-next="1">🎁 Open Your Surprise</button>
+        </div>
+      </section>
+
+      <section class="page" id="page-2">
+        <div class="content-card glass-card">
+          <p class="eyebrow">💌 A letter just for you</p>
+          <h1>💜 A Letter Just For You 💜</h1>
+          <div class="letter" id="letter-text"></div>
+          <button class="primary-btn" data-next="2">Continue</button>
+        </div>
+      </section>
+
+      <section class="page" id="page-3">
+        <div class="content-card glass-card">
+          <p class="eyebrow">💜 A little question</p>
+          <h1>💜 Will You Always Be My Best Friend? 🥺</h1>
+          <div class="choice-row" id="choice-row">
+            <button class="choice-btn yes" data-choice="yes">YES 💜</button>
+            <button class="choice-btn no" data-choice="no">NO 🤭</button>
+          </div>
+          <div class="choice-result" id="choice-result"></div>
+        </div>
+      </section>
+
+      <section class="page" id="page-4">
+        <div class="content-card glass-card gallery-card">
+          <p class="eyebrow">📷 Beautiful memories</p>
+          <h1>💜 Beautiful Memories 💜</h1>
+          <div class="gallery-frame">
+            <img id="gallery-image" src="photos/photo1.jpg" alt="Memory" />
+            <div class="gallery-caption" id="gallery-caption">💜 Beautiful Memories</div>
+          </div>
+        </div>
+      </section>
+
+      <section class="page" id="page-5">
+        <div class="content-card glass-card">
+          <p class="eyebrow">🎁 One last gift</p>
+          <h1>🎁 One Last Gift</h1>
+          <p class="lead">
+            I still have one more surprise waiting for you...
+          </p>
+          <button class="primary-btn" data-next="5">💜 Open My Gift</button>
+        </div>
+      </section>
+
+      <section class="page" id="page-6">
+        <div class="content-card glass-card phone-card">
+          <p class="eyebrow">📞 Call Me Anytime</p>
+          <h1>📞 Call Me Anytime</h1>
+          <div class="phone-number">+91 9360299237</div>
+          <p class="lead">
+            This number will never change.<br />
+            Whenever you miss me...<br />
+            Call me.<br />
+            No matter how many years pass...<br />
+            I'll always be there.
+          </p>
+          <button class="primary-btn" data-next="6">✨ Final Surprise</button>
+        </div>
+      </section>
+
+      <section class="page" id="page-7">
+        <div class="final-screen">
+          <div class="loading-card glass-card">
+            <p class="eyebrow">✨ Preparing your memories</p>
+            <h1>Loading Memories...</h1>
+            <div class="loading-bar"><span id="loading-fill"></span></div>
+            <div class="loading-progress-label" id="loading-progress-label">0%</div>
+            <div class="loading-text" id="loading-text">Starting the magic...</div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <button class="music-btn" id="music-toggle">▶ Play Music</button>
+
+    <audio id="bg-music" loop preload="auto">
+      <source src="music.mp3" type="audio/mpeg" />
+    </audio>
+
+    <script src="script.js"></script>
+  </body>
+</html>
